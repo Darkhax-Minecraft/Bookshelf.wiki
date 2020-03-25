@@ -97,3 +97,40 @@ This condition allows you to check if the position the loot ie being generated a
   "max": 12
 }
 ```
+
+## Global Loot Modifiers
+Bookshelf adds several new global modifier types which can be used while the mod is present.
+
+**NOTICE:** These docs assume [this](https://github.com/MinecraftForge/MinecraftForge/pull/6554) PR was merged into forge. Without this PR the type value is not used and must instead be specified using the name of the file. 
+
+### bookshelf:clear (5.2.5+)
+This modifier will completely remove all drops from the table.
+
+**example**
+```json
+{
+  "type": "bookshelf:clear"
+}
+```
+
+### bookshelf:silk_touch (5.2.5+)
+This modifier will apply silk touch if it did not already exist.
+
+**example**
+```json
+{
+  "type": "bookshelf:silk_touch"
+}
+```
+
+### bookshelf:convert (5.2.5+)
+This modifier will convert each item dropped into the result of another loot table.
+
+**example**
+```json
+{
+  "type": "bookshelf:convert",
+  "table": "minecraft:chests/simple_dungeon",
+  "chance": 0.05
+}
+```
