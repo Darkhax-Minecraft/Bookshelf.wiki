@@ -82,19 +82,42 @@ mansion, desert_pyramid, buried_treasure, igloo, stronghold, monument, pillager_
 ### bookshelf:check_redstone_power (5.2.5+)
 This condition allows you to check if the position the loot ie being generated at has been powered by redstone. An optional min and max value can be specified to limit the range of signal strengths accepted. The default range is 1 to 15 and is an inclusive range.
 
-**Example:**
-```json
-{
-  "condition": "bookshelf:check_redstone_power"
-}
-```
-
-**Example 2:**
+**Example: If Redstone Power is exactly 5**
 ```json
 {
   "condition": "bookshelf:check_redstone_power",
-  "min": 9,
-  "max": 12
+  "value": 5
+}
+```
+
+**Example 2: Redstone Power is 5 or greater**
+```json
+{
+  "condition": "bookshelf:check_redstone_power",
+  "value": {
+    "min": 5
+  }
+}
+```
+
+**Example 3: Redstone Power is 5 or lower**
+```json
+{
+  "condition": "bookshelf:check_redstone_power",
+  "value": {
+    "max": 5
+  }
+}
+```
+
+**Example 3: Redstone Power is between 5 and 10**
+```json
+{
+  "condition": "bookshelf:check_redstone_power",
+  "value": {
+    "min": 5,
+    "max": 10
+  }
 }
 ```
 
