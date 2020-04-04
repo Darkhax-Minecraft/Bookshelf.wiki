@@ -110,7 +110,7 @@ This condition allows you to check if the position the loot ie being generated a
 }
 ```
 
-**Example 3: Redstone Power is between 5 and 10**
+**Example 4: Redstone Power is between 5 and 10**
 ```json
 {
   "condition": "bookshelf:check_redstone_power",
