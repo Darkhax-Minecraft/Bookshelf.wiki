@@ -4,5 +4,5 @@ Welcome to the official Bookshelf Wiki. Bookshelf is a library mod for Minecraft
 - [Issues & Feature Requests](https://github.com/Darkhax-Minecraft/Bookshelf/issues)
 - [Discord](https://discord.darkhax.net/)
 - [Twitter](https://twitter.com/DarkhaxDev)
-- [Downloads](https://www.curseforge.com/minecraft/mc-mods/bookshelf)
+- [Downloads](https://www.curseforge.com/minecraft/mc-mods/cauldron-recipes)
 - [Patreon](https://www.patreon.com/Darkhax)
