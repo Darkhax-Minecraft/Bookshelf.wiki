@@ -6,7 +6,8 @@ Bookshelf makes many additions to the loot table system. These changes are inten
 ## Loot Conditions
 Bookshelf adds several new loot conditions which may be used while the mod is present.
 
-### bookshelf:check_biome_tag (5.2.5+)
+### Check Biome Tag
+**Only In:** 5.2.5+    
 This condition checks if the loot is being generated within a biome that has a specified biome dictionary tag. Biome tags are defined by MinecraftForge and are generally all upper cased strings.
 
 This is a list of all the biome tags included with Forge by default.
@@ -22,7 +23,8 @@ SNOWY, BEACH, SAVANNA, MESA, RARE, SPOOKY, WET, SPARSE, MOUNTAIN, DRY, RIVER, MA
 }
 ```
 
-### bookshelf:check_dimension (5.2.5+)
+### Check Dimension
+**Only In:** 5.2.5+    
 This condition checks if the loot is being generated within a given dimension.
 
 **Example:**
@@ -33,7 +35,8 @@ This condition checks if the loot is being generated within a given dimension.
 }
 ```
 
-### bookshelf:check_village (5.2.5+)
+### Check For Village
+**Only In:** 5.2.5+    
 This condition checks if the loot is being generated within the bounds of a village.
 
 **Example:**
@@ -43,7 +46,8 @@ This condition checks if the loot is being generated within the bounds of a vill
 }
 ```
 
-### bookshelf:check_raid (5.2.5+)
+### Check For Raid
+**Only In:** 5.2.5+    
 This condition checks if the loot is being generated within the bounds of an active raid.
 
 **Example:**
@@ -53,7 +57,8 @@ This condition checks if the loot is being generated within the bounds of an act
 }
 ```
 
-### bookshelf:slime_chunk (5.2.5+)
+### Check For Slime Chunk
+**Only In:** 5.2.5+    
 This condition checks if the loot is being generated within a slime chunk.
 
 **Example:**
@@ -63,7 +68,8 @@ This condition checks if the loot is being generated within a slime chunk.
 }
 ```
 
-### bookshelf:check_structure (5.2.5+)
+### Check For Structure
+**Only In:** 5.2.5+    
 This condition checks if the loot is being generated within the bounds of a structure. Vanilla structure names tend to be all lower case. Modded structures tend to be prefixed with the mod id.
 
 This is a list of all vanilla structure names.
@@ -79,7 +85,8 @@ mansion, desert_pyramid, buried_treasure, igloo, stronghold, monument, pillager_
 }
 ```
 
-### bookshelf:check_redstone_power (5.2.5+)
+### Check Redstone Power
+**Only In:** 5.2.5+    
 This condition allows you to check if the position the loot ie being generated at has been powered by redstone. An optional min and max value can be specified to limit the range of signal strengths accepted. The default range is 1 to 15 and is an inclusive range.
 
 **Example: If Redstone Power is exactly 5**
@@ -124,9 +131,8 @@ This condition allows you to check if the position the loot ie being generated a
 ## Global Loot Modifiers
 Bookshelf adds several new global modifier types which can be used while the mod is present.
 
-**NOTICE:** These docs assume [this](https://github.com/MinecraftForge/MinecraftForge/pull/6554) PR was merged into forge. Without this PR the type value is not used and must instead be specified using the name of the file. 
-
-### bookshelf:clear (5.2.5+)
+### Clear Items
+**Only In:** 5.2.5+    
 This modifier will completely remove all drops from the table.
 
 **example**
@@ -136,7 +142,8 @@ This modifier will completely remove all drops from the table.
 }
 ```
 
-### bookshelf:silk_touch (5.2.5+)
+### Apply Silk Touch
+**Only In:** 5.2.5+    
 This modifier will apply silk touch if it did not already exist.
 
 **example**
@@ -146,7 +153,8 @@ This modifier will apply silk touch if it did not already exist.
 }
 ```
 
-### bookshelf:convert (5.2.5+)
+### Convert To Different Table
+**Only In:** 5.2.5+    
 This modifier will convert each item dropped into the result of another loot table.
 
 **example**
