@@ -13,6 +13,7 @@
 Bookshelf expands the vanilla data pack specification to include several new types of recipes. As long as Bookshelf is installed you can use these recipe types in your mods, mod packs, data packs, maps, and servers.
 
 ## Shaped Damage Recipe
+**Only in:** 5.6.37+    
 This recipe type is an extension of the shaped crafting recipe which does durability damage to damageable inputs rather than completely consuming them. If an item has the Unbreakable NBT tag it will be accepted but won't be damaged or consumed.
 
 The format for this recipe is the same as the vanilla shaped recipe however there are two optional values.
@@ -45,6 +46,7 @@ The format for this recipe is the same as the vanilla shaped recipe however ther
 ```
 
 ## Shapeless Damage Recipe
+**Only in:** 5.6.37+    
 This recipe type is an extension of the shapeless crafting recipe which does durability damage to damageable inputs rather than completely consuming them. If an item has the Unbreakable NBT tag it will be accepted but won't be damaged or consumed.
 
 The format for this recipe is the same as the vanilla shapeless recipe however there are two optional values.
@@ -75,6 +77,7 @@ The format for this recipe is the same as the vanilla shapeless recipe however t
 Bookshelf expands the vanilla data pack specification to include several new types of ingredients. As long as Bookshelf is installed you can use these recipe types in your mods, mod packs, data packs, maps, and servers.
 
 ## Any Hoe
+**Only in:** 5.6.37+    
 This ingredient can be used as a stand in for any hoe item. It will check if the item is defined as a hoe in the code. If it is not a fallback check for the `forge:hoes` or `forge:tools/hoes` item tag will be done.
 
 ```json
@@ -84,6 +87,7 @@ This ingredient can be used as a stand in for any hoe item. It will check if the
 ```
 
 ## Any Pickaxe
+**Only in:** 5.6.37+    
 This ingredient can be used as a stand in for any pickaxe item. It will check if the item is defined as a pickaxe in the code. If it is not a fallback check for the `forge:pickaxes` or `forge:tools/pickaxes` item tag will be done.
 
 ```json
@@ -93,6 +97,7 @@ This ingredient can be used as a stand in for any pickaxe item. It will check if
 ```
 
 ## Any Axe
+**Only in:** 5.6.37+    
 This ingredient can be used as a stand in for any axe item. It will check if the item is defined as an axe in the code. If it is not a fallback check for the `forge:axes` or `forge:tools/axes` item tag will be done.
 
 ```json
@@ -102,6 +107,7 @@ This ingredient can be used as a stand in for any axe item. It will check if the
 ```
 
 ## Any Shovel
+**Only in:** 5.6.37+    
 This ingredient can be used as a stand in for any shovel item. It will check if the item is defined as a shovel in the code. If it is not a fallback check for the `forge:shovels` or `forge:tools/shovels` item tag will be done.
 
 ```json
@@ -111,6 +117,7 @@ This ingredient can be used as a stand in for any shovel item. It will check if 
 ```
 
 ## Any Sword
+**Only in:** 5.6.37+    
 This ingredient can be used as a stand in for any sword item. It will check if the item is defined as a sword in the code. If it is not a fallback check for the `forge:swords` or `forge:tools/swords` item tag will be done.
 
 ```json
