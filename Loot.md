@@ -1,8 +1,11 @@
 Bookshelf makes many additions to the loot table system. These changes are intended for mod authors however they can also be used by data packs.
 
 ## Quick Links
-- [Loot Conditions](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot-Tables#loot-conditions)
-- [Loot Modifiers](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot-Tables#global-loot-modifiers)
+- [Loot Conditions](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#loot-conditions)
+  - []()
+  - []()
+  - []()
+- [Loot Modifiers](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#global-loot-modifiers)
 
 ## Loot Conditions
 Bookshelf adds several new loot conditions which may be used while the mod is present.
