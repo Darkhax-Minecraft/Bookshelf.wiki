@@ -1,11 +1,15 @@
-Bookshelf makes many additions to the loot table system. These changes are intended for mod authors however they can also be used by data packs.
-
-## Quick Links
+## Contents
 - [Loot Conditions](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#loot-conditions)
-  - []()
-  - []()
-  - []()
+  - [In Biome Tag](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-biome-tag)
+  - [In Dimension](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-dimension)
+  - [In Village](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-for-village)
+  - [Active Raid](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-for-raid)
+  - [In Slime Chunk](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-for-slime-chunk)
+  - [Redstone Power](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-redstone-power)
 - [Loot Modifiers](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#global-loot-modifiers)
+  - [Clear Loot](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#clear-items)
+  - [Apply Silk Touch](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#apply-silk-touch)
+  - [Convert Table](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#convert-to-different-table)
 
 ## Loot Conditions
 Bookshelf adds several new loot conditions which may be used while the mod is present.
