@@ -1,3 +1,14 @@
+# Content
+- [Recipe Types](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#recipe-types)
+  - [Shaped Damage Recipe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#shaped-damage-recipe)
+  - [Shapeless Damage Recipe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#shapeless-damage-recipe)
+- [Ingredients](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#ingredients)
+  - [Any Hoe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-hoe)
+  - [Any Pickaxe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-pickaxe)
+  - [Any Axe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-axe)
+  - [Any Shovel](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-shovel)
+  - [Any Sword](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-sword)
+
 # Recipe Types
 Bookshelf expands the vanilla data pack specification to include several new types of recipes. As long as Bookshelf is installed you can use these recipe types in your mods, mod packs, data packs, maps, and servers.
 
