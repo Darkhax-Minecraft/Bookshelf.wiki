@@ -324,6 +324,7 @@ This modifier will convert each item dropped into the result of another loot tab
 An item predicate will check if an item matches a given set of conditions. While these are functionally similar to Ingredients they are completely distinct systems. Minecraft and mods use these in various systems throughout data packs such as the inventory change advancement trigger.
 
 ### Mod Id Predicate
+**Only In:** 5.6.40
 This item predicate checks if the item is from a given mod by comparing it's registry name against the specified modid.
 
 ```json
@@ -334,6 +335,7 @@ This item predicate checks if the item is from a given mod by comparing it's reg
 ```
 
 ### Ingredient Predicate
+**Only In:** 5.6.40
 This predicate will compare the item against any ingredient. This allows for the entire ingredient specification to be used in any item predicate.
 
 ```json
