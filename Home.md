@@ -7,26 +7,5 @@ Welcome to the official Bookshelf Wiki. Bookshelf is a library mod for Minecraft
 - [Downloads](https://www.curseforge.com/minecraft/mc-mods/bookshelf)
 - [Patreon](https://www.patreon.com/Darkhax)
 
-# Datapack Expansion
-- [Recipes](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes)
-  - [Recipe Types](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#recipe-types)
-    - [Shaped Damage Recipe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#shaped-damage-recipe)
-    - [Shapeless Damage Recipe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#shapeless-damage-recipe)
-  - [Ingredients](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#ingredients)
-    - [Any Hoe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-hoe)
-    - [Any Pickaxe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-pickaxe)
-    - [Any Axe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-axe)
-    - [Any Shovel](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-shovel)
-    - [Any Sword](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-sword)
-- [Loot](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot)
-  - [Loot Conditions](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#loot-conditions)
-    - [In Biome Tag](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-biome-tag)
-    - [In Dimension](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-dimension)
-    - [In Village](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-for-village)
-    - [Active Raid](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-for-raid)
-    - [In Slime Chunk](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-for-slime-chunk)
-    - [Redstone Power](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#check-redstone-power)
-  - [Loot Modifiers](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#global-loot-modifiers)
-    - [Clear Loot](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#clear-items)
-    - [Apply Silk Touch](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#apply-silk-touch)
-    - [Convert Table](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Loot#convert-to-different-table)
+## Data Pack Expansion
+This mod makes a significant number of additions to the data pack specification. These additions can be used as long as Bookshelf is installed on the client and server. You can learn more about these changes [here](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs).
