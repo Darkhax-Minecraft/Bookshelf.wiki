@@ -24,7 +24,7 @@ Bookshelf greatly expands the data pack specification with many new features. An
   - [Convert Table](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#convert-to-different-table)
 
 # Recipe Types
-Bookshelf expands the vanilla data pack specification to include several new types of recipes. As long as Bookshelf is installed you can use these recipe types in your mods, mod packs, data packs, maps, and servers.
+Recipe types allow different characteristics to be applied to a recipe.
 
 ## Shaped Damage Recipe
 **Only in:** 5.6.37+    
@@ -88,7 +88,7 @@ The format for this recipe is the same as the vanilla shapeless recipe however t
 ```
 
 # Ingredients
-Bookshelf expands the vanilla data pack specification to include several new types of ingredients. As long as Bookshelf is installed you can use these recipe types in your mods, mod packs, data packs, maps, and servers.
+Ingredients are used to check if an input item matches a set of given conditions. These are typically used for recipe inputs however other systems and mods may use them as well.
 
 ## Mod ID
 **Only in:** 5.6.39+
@@ -152,7 +152,7 @@ This ingredient can be used as a stand in for any sword item. It will check if t
 ```
 
 ## Loot Conditions
-Bookshelf adds several new loot conditions which may be used while the mod is present.
+Loot conditions are used to check if something can happen within a specific game context. They are primarily used for loot tables however they are also sometimes used in situations which have nothing to do with loot.
 
 ### Check Biome Tag
 **Only In:** 5.2.5+    
@@ -277,7 +277,7 @@ This condition allows you to check if the position the loot ie being generated a
 ```
 
 ## Global Loot Modifiers
-Bookshelf adds several new global modifier types which can be used while the mod is present.
+Global loot modifiers are a Minecraft Forge mechanic which allow for the results of any loot table to be modified under specific conditions.
 
 ### Clear Items
 **Only In:** 5.2.5+    
@@ -286,7 +286,8 @@ This modifier will completely remove all drops from the table.
 **example**
 ```json
 {
-  "type": "bookshelf:clear"
+  "type": "bookshelf:clear",
+  "conditions": []
 }
 ```
 
@@ -297,7 +298,8 @@ This modifier will apply silk touch if it did not already exist.
 **example**
 ```json
 {
-  "type": "bookshelf:silk_touch"
+  "type": "bookshelf:silk_touch",
+  "conditions": []
 }
 ```
 
@@ -311,5 +313,31 @@ This modifier will convert each item dropped into the result of another loot tab
   "type": "bookshelf:convert",
   "table": "minecraft:chests/simple_dungeon",
   "chance": 0.05
+  "conditions": []
+}
+```
+
+## Item Predicates
+An item predicate will check if an item matches a given set of conditions. While these are functionally similar to Ingredients they are completely distinct systems. Minecraft and mods use these in various systems throughout data packs such as the inventory change advancement trigger.
+
+### Mod Id Predicate
+This item predicate checks if the item is from a given mod by comparing it's registry name against the specified modid.
+
+```json
+{
+  "type": "bookshelf:modid",
+  "modid": "awaa"
+}
+```
+
+### Ingredient Predicate
+This predicate will compare the item against any ingredient. This allows for the entire ingredient specification to be used in any item predicate.
+
+```json
+{
+  "type": "bookshelf:ingredient",
+  "ingredient": {
+    "type": "bookshelf:any_hoe"
+  }
 }
 ```
