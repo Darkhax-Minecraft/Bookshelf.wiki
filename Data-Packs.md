@@ -22,6 +22,9 @@ Bookshelf greatly expands the data pack specification with many new features. An
   - [Clear Loot](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#clear-items)
   - [Apply Silk Touch](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#apply-silk-touch)
   - [Convert Table](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#convert-to-different-table)
+- [Item Predicate](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#item-predicates)
+  - [Mod ID](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#mod-id-predicate)
+  - [Ingredient](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#ingredient-predicate)
 
 # Recipe Types
 Recipe types allow different characteristics to be applied to a recipe.
@@ -312,7 +315,7 @@ This modifier will convert each item dropped into the result of another loot tab
 {
   "type": "bookshelf:convert",
   "table": "minecraft:chests/simple_dungeon",
-  "chance": 0.05
+  "chance": 0.05,
   "conditions": []
 }
 ```
