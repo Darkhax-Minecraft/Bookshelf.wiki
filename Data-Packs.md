@@ -326,7 +326,7 @@ This item predicate checks if the item is from a given mod by comparing it's reg
 ```json
 {
   "type": "bookshelf:modid",
-  "modid": "awaa"
+  "modid": "minecraft"
 }
 ```
 
