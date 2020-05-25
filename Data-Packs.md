@@ -1,7 +1,6 @@
 Bookshelf greatly expands the data pack specification with many new features. Any mod, modpack, datapack, server, or world file may use these expanded features as long as Bookshelf is installed on the client and server.
 
 # Content
-https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#shaped-damage-recipe
 - [Recipe Types](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#recipe-types)
   - [Shaped Damage Recipe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#shaped-damage-recipe)
   - [Shapeless Damage Recipe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Data-Packs#shapeless-damage-recipe)
