@@ -3,6 +3,7 @@
   - [Shaped Damage Recipe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#shaped-damage-recipe)
   - [Shapeless Damage Recipe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#shapeless-damage-recipe)
 - [Ingredients](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#ingredients)
+  - [Mod ID](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#mod-id)
   - [Any Hoe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-hoe)
   - [Any Pickaxe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-pickaxe)
   - [Any Axe](https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Recipes#any-axe)
@@ -75,6 +76,17 @@ The format for this recipe is the same as the vanilla shapeless recipe however t
 
 # Ingredients
 Bookshelf expands the vanilla data pack specification to include several new types of ingredients. As long as Bookshelf is installed you can use these recipe types in your mods, mod packs, data packs, maps, and servers.
+
+## Mod ID
+**Only in:** 5.6.39+
+This ingredient can be used to accept any item from a specific mod. This is done by checking the namespace of the item and comparing it against the provided modid. The namespace is the text before the colon character in the item ID.
+
+```json
+{
+  "type": "bookshelf:modid",
+  "modid": "darkutils"
+}
+```
 
 ## Any Hoe
 **Only in:** 5.6.37+    
